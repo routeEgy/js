@@ -1,68 +1,31 @@
 
 
-
-// array 
-// --------------------
-// array methods 
-// ---------------------
-
-
-// CRUDS
-// ---------------------
-// add product 
-// --------------------
-// local storage  
-// -----------------------
-// display 
-// -------------------
-// update 
-// --------------
-// delete 
+var productNameInput = document.getElementById('productName') ;
+var productPriceInput = document.getElementById('productPrice') ;
+var productCategoryInput = document.getElementById('productCategory') ;
+var productDescInput = document.getElementById('productDesc') ;
 
 
-// object properties (data) + methods (functions)
-
-// spreed 
-// ...items: string[]
-//! list colors 
-// var colors = {
-//     c1 : "red" , 
-//     c2 : "gray" , 
-//     c3 : "aqua" , 
-//     key : "red" , 
-// } ;
-//! 1000
-//!            0        1        2        3          4    ..........
+var productList = [] ; //!  [] [] []
+if(localStorage.getItem('productList') == null) {
+    productList  = [] ; 
+}else {
+    productList = JSON.parse(localStorage.getItem('productList'))
+}
 
 
-function addProduct() { 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
- // 
+
+function addProduct() {
+    var product = {
+        name : productNameInput.value ,
+        price  : productPriceInput.value ,
+        category : productCategoryInput.value ,
+        desc : productDescInput.value
+    };
+
+    productList.push(product);
+
+    localStorage.setItem('productList' , JSON.stringify(productList)) ;//!   
+    
 };
-
 
